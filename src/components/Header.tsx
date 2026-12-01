@@ -13,13 +13,13 @@ export default function Header() {
       <div className="container flex h-16 items-center justify-between">
         <Link href="/" className="flex items-center gap-2">
           <Image
-            src="/logodesign.png"
-            alt="長野県ピックルボール協会"
+            src="/logo.svg"
+            alt="桜市ピックルボール協会"
             width={32}
             height={32}
             className="rounded-md"
           />
-          <span className="hidden font-bold sm:inline-block">長野県ピックルボール協会</span>
+          <span className="hidden font-bold sm:inline-block">桜市ピックルボール協会</span>
         </Link>
 
         {/* デスクトップナビゲーション */}

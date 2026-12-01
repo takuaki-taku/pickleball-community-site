@@ -1,8 +1,8 @@
 # Pickleball Community Site
 
-A full-stack website for a regional pickleball community, bringing club information, event schedules, and announcements together in one place.
+A full-stack website for a regional pickleball community, bringing club information, event schedules, and announcements together in one place. The demo is themed around the fictional **Sakura City Pickleball Association** (桜市ピックルボール協会).
 
-> **Note:** This is an unofficial portfolio project. I built it with a pickleball association in Nagano, Japan in mind, but it was not adopted. It is not affiliated with or endorsed by any organization.
+> **Note:** This is a portfolio project. I originally built it with a regional pickleball association in Japan in mind, but it was not adopted. The organization shown in the demo is fictional, and the project is not affiliated with or endorsed by any real organization.
 
 **Live demo:** [naganopickleball.vercel.app](https://naganopickleball.vercel.app) (the user interface is in Japanese)
 
