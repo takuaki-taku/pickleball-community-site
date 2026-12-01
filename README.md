@@ -6,6 +6,8 @@ A full-stack website for a regional pickleball community, bringing club informat
 
 **Live demo:** [naganopickleball.vercel.app](https://naganopickleball.vercel.app) (the user interface is in Japanese)
 
+The live demo is **read-only**: you can explore the admin panel, but the server rejects any changes to data and image uploads.
+
 ## Features
 
 - **Club directory:** browse local clubs, with details and photo galleries
@@ -56,6 +58,8 @@ A full-stack website for a regional pickleball community, bringing club informat
    ```env
    DATABASE_URL="postgresql://USER:PASSWORD@HOST:5432/DATABASE"
    BLOB_READ_WRITE_TOKEN="your-vercel-blob-token"
+   # Local development only: enables create, edit, delete, upload, and seeding
+   ALLOW_WRITES="true"
    ```
 
 3. Apply the database migrations:
@@ -88,7 +92,7 @@ A full-stack website for a regional pickleball community, bringing club informat
 
 ## Planned Improvements
 
-- Replace the demo admin login with production-grade authentication and authorization
+- Add production-grade authentication and authorization before enabling writes on a public deployment
 
 ## License
 
