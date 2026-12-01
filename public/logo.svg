@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sakura City Pickleball Association">
+  <rect width="64" height="64" rx="14" fill="#fbe4ec"/>
+  <g fill="#e5739d">
+    <path id="p" d="M32 31C22 25 22 12 28 8l4 5 4-5c6 4 6 17-4 23z"/>
+    <use href="#p" transform="rotate(72 32 32)"/>
+    <use href="#p" transform="rotate(144 32 32)"/>
+    <use href="#p" transform="rotate(216 32 32)"/>
+    <use href="#p" transform="rotate(288 32 32)"/>
+  </g>
+  <circle cx="32" cy="32" r="8" fill="#f4d03f"/>
+  <g fill="#8a6d00"><circle cx="29" cy="30" r="1.5"/><circle cx="35" cy="30" r="1.5"/><circle cx="32" cy="35.5" r="1.5"/></g>
+</svg>
