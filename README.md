@@ -1,118 +1,95 @@
-# Nagano Pickleball Website
+# Pickleball Community Site
 
-A comprehensive website for the Nagano Pickleball community, featuring club information, event schedules, announcements, and administrative features.
+A full-stack website for a regional pickleball community, bringing club information, event schedules, and announcements together in one place.
 
-## 🌐 Live Demo
+> **Note:** This is an unofficial portfolio project. I built it with a pickleball association in Nagano, Japan in mind, but it was not adopted. It is not affiliated with or endorsed by any organization.
 
-**Deployed on Vercel**: [https://naganopickleball.vercel.app](https://naganopickleball.vercel.app)
+**Live demo:** [naganopickleball.vercel.app](https://naganopickleball.vercel.app) (the user interface is in Japanese)
 
-## 📋 Overview
+## Features
 
-This is a full-stack web application built for the Nagano Pickleball community. It provides information about local clubs, event schedules, announcements, and includes an admin panel for content management.
+- **Club directory:** browse local clubs, with details and photo galleries
+- **Schedules:** list view and monthly calendar with filtering by club
+- **Announcements:** publish and read community news
+- **Admin panel:** create, edit, and delete clubs, schedules, and announcements
+- **Image uploads:** stored in Vercel Blob
+- **Responsive layout:** designed for desktop and mobile
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-- **Frontend Framework**: Next.js 14+ (App Router)
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS
-- **Database**: Prisma ORM
-- **Deployment**: Vercel
+| Area | Technology |
+| --- | --- |
+| Framework | Next.js 15 (App Router), React 19 |
+| Language | TypeScript |
+| Styling / UI | Tailwind CSS, shadcn/ui (Radix UI) |
+| API | Next.js Route Handlers |
+| Database | PostgreSQL with Prisma ORM |
+| File storage | Vercel Blob |
+| Hosting | Vercel |
 
-## ✨ Features
+## Data Model
 
-- 🏢 **Club Information**: Browse and view details about local pickleball clubs
-- 📅 **Event Schedule**: View upcoming events and calendar
-- 📢 **Announcements**: Stay updated with community announcements
-- 👨‍💼 **Admin Panel**: Manage clubs, events, and announcements
-- 📱 **Responsive Design**: Works seamlessly on all devices
-- ⚡ **Fast Performance**: Optimized with Next.js
+- **Club:** profile, activity details, contact information, and images
+- **Schedule:** date, time, and location, linked to a club
+- **Announcement:** title, summary, content, and publication status
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
-- Node.js 18+
-- npm, yarn, pnpm, or bun
+- Node.js 24.x
+- A PostgreSQL database
+- A Vercel Blob store (required for image uploads)
 
 ### Installation
 
-1. Clone the repository:
-```bash
-git clone https://github.com/takuaki-taku/webPageFornNgano.git
-cd webPageFornNgano
-```
+1. Clone the repository and install dependencies:
 
-2. Install dependencies:
-```bash
-npm install
-# or
-yarn install
-# or
-pnpm install
-```
+   ```bash
+   git clone https://github.com/takuaki-taku/pickleball-community-site.git
+   cd pickleball-community-site
+   npm install
+   ```
 
-3. Set up environment variables:
-```bash
-cp .env.example .env
-# Edit .env with your database credentials
-```
+2. Create a `.env` file in the project root:
 
-4. Set up the database:
-```bash
-npx prisma migrate dev
-npx prisma generate
-```
+   ```env
+   DATABASE_URL="postgresql://USER:PASSWORD@HOST:5432/DATABASE"
+   BLOB_READ_WRITE_TOKEN="your-vercel-blob-token"
+   ```
 
-5. Run the development server:
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-```
+3. Apply the database migrations:
 
-6. Open [http://localhost:3000](http://localhost:3000) in your browser.
+   ```bash
+   npx prisma migrate dev
+   ```
 
-## 📁 Project Structure
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open [http://localhost:3000](http://localhost:3000).
+
+## Project Structure
 
 ```
-webPageFornNgano/
-├── src/
-│   ├── app/                    # Next.js App Router pages
-│   │   ├── admin/             # Admin panel pages
-│   │   ├── club/              # Club pages
-│   │   └── schedule/          # Schedule pages
-│   ├── components/            # React components
-│   ├── hooks/                 # Custom React hooks
-│   └── styles/               # Global styles
-├── prisma/                    # Prisma schema and migrations
-└── public/                   # Static assets
+├── prisma/             # Schema and migrations
+├── public/             # Static assets
+└── src/
+    ├── app/            # Pages and API routes (App Router)
+    │   ├── admin/      # Admin panel
+    │   └── api/        # Route Handlers
+    ├── components/     # React components
+    ├── hooks/          # Custom hooks
+    └── lib/            # Database access and utilities
 ```
 
-## 🔧 Available Scripts
+## Planned Improvements
 
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run start` - Start production server
-- `npm run lint` - Run ESLint
+- Replace the demo admin login with production-grade authentication and authorization
 
-## 📦 Database
-
-This project uses Prisma ORM for database management. The database schema includes:
-- Clubs
-- Events/Schedules
-- Announcements
-- User management
-
-## 🚢 Deployment
-
-This project is deployed on Vercel. The deployment is automatically triggered on push to the main branch.
-
-## 📝 License
+## License
 
 MIT License
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome!
