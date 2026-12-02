@@ -4,7 +4,7 @@ A full-stack website for a regional pickleball community, bringing club informat
 
 > **Note:** This is a portfolio project. I originally built it with a regional pickleball association in Japan in mind, but it was not adopted. The organization shown in the demo is fictional, and the project is not affiliated with or endorsed by any real organization.
 
-**Live demo:** [pickleball-community-site.vercel.app](https://pickleball-community-site.vercel.app) (the user interface is in Japanese)
+**Live demo:** [English](https://pickleball-community-site.vercel.app/en) · [日本語](https://pickleball-community-site.vercel.app/ja)
 
 The live demo is **read-only**: you can explore the admin panel, but the server rejects any changes to data and image uploads.
 
@@ -15,6 +15,7 @@ The live demo is **read-only**: you can explore the admin panel, but the server 
 - **Announcements:** publish and read community news
 - **Admin panel:** create, edit, and delete clubs, schedules, and announcements
 - **Image uploads:** stored in Vercel Blob
+- **Bilingual (Japanese / English):** locale-based routing, automatic language detection, and a language switcher. Content stored in the database has an English version too, and falls back to Japanese when a translation is missing
 - **Responsive layout:** designed for desktop and mobile
 
 ## Tech Stack
@@ -24,6 +25,7 @@ The live demo is **read-only**: you can explore the admin panel, but the server 
 | Framework | Next.js 15 (App Router), React 19 |
 | Language | TypeScript |
 | Styling / UI | Tailwind CSS, shadcn/ui (Radix UI) |
+| Internationalization | next-intl |
 | API | Next.js Route Handlers |
 | Database | PostgreSQL with Prisma ORM |
 | File storage | Vercel Blob |
@@ -34,6 +36,8 @@ The live demo is **read-only**: you can explore the admin panel, but the server 
 - **Club:** profile, activity details, contact information, and images
 - **Schedule:** date, time, and location, linked to a club
 - **Announcement:** title, summary, content, and publication status
+
+Text fields have an English counterpart (for example `name` and `nameEn`). The admin panel is Japanese-only for now.
 
 ## Getting Started
 
@@ -74,11 +78,12 @@ The live demo is **read-only**: you can explore the admin panel, but the server 
    npm run dev
    ```
 
-5. Open [http://localhost:3000](http://localhost:3000).
+5. Open [http://localhost:3000](http://localhost:3000). Optionally load the sample data (Japanese and English) by visiting `/api/seed` once while `ALLOW_WRITES` is enabled.
 
 ## Project Structure
 
 ```
+├── messages/           # Translations (ja.json, en.json)
 ├── prisma/             # Schema and migrations
 ├── public/             # Static assets
 └── src/
@@ -86,6 +91,7 @@ The live demo is **read-only**: you can explore the admin panel, but the server 
     │   ├── admin/      # Admin panel
     │   └── api/        # Route Handlers
     ├── components/     # React components
+    ├── i18n/           # Locale routing and request config
     ├── hooks/          # Custom hooks
     └── lib/            # Database access and utilities
 ```
