@@ -4,7 +4,7 @@ A full-stack website for a regional pickleball community, bringing club informat
 
 > **Note:** This is a portfolio project. I originally built it with a regional pickleball association in Japan in mind, but it was not adopted. The organization shown in the demo is fictional, and the project is not affiliated with or endorsed by any real organization.
 
-**Live demo:** [naganopickleball.vercel.app](https://naganopickleball.vercel.app) (the user interface is in Japanese)
+**Live demo:** [pickleball-community-site.vercel.app](https://pickleball-community-site.vercel.app) (the user interface is in Japanese)
 
 The live demo is **read-only**: you can explore the admin panel, but the server rejects any changes to data and image uploads.
 
