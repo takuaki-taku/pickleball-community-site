@@ -1,0 +1,107 @@
+{
+  "Meta": {
+    "siteName": "Sakura City Pickleball Association",
+    "description": "A portfolio demo site themed around a fictional pickleball association.",
+    "clubsTitle": "Clubs",
+    "scheduleTitle": "Schedule",
+    "calendarTitle": "Monthly calendar",
+    "announcementsTitle": "Announcements"
+  },
+  "Nav": {
+    "home": "Home",
+    "clubs": "Clubs",
+    "schedule": "Schedule",
+    "announcements": "Announcements",
+    "admin": "Admin",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Switch language",
+    "switchTo": "日本語"
+  },
+  "Footer": {
+    "description": "A portfolio demo site themed around a fictional association. Find club practice schedules, tournaments, and events for Sakura City in one place.",
+    "links": "Links",
+    "contact": "Contact",
+    "contactBody": "Please reach us at the email address below.",
+    "copyright": "Sakura City Pickleball Association (fictional)"
+  },
+  "Home": {
+    "heroTitle": "Welcome to the Sakura City Pickleball Association",
+    "heroLead": "Your guide to pickleball in Sakura City. Check practice schedules for local clubs and upcoming tournaments.",
+    "viewSchedule": "View schedule",
+    "findClubs": "Find a club",
+    "heroAlt": "People playing pickleball",
+    "aboutTitle": "What is pickleball?",
+    "aboutText": "Pickleball is a paddle sport that blends elements of tennis, badminton, and table tennis. Born in the United States, it is enjoyed by players of all ages and is spreading quickly in Japan.",
+    "featureBeginnerTitle": "Beginner-friendly",
+    "featureBeginnerBody": "The rules are simple, so you can start playing in no time.",
+    "featureSocialTitle": "Social",
+    "featureSocialBody": "Played mostly as doubles, it is a great way to meet people.",
+    "featureActiveTitle": "Gentle exercise",
+    "featureActiveBody": "Not too intense, yet a good way to stay healthy.",
+    "clubsHeading": "Local clubs",
+    "viewAllClubs": "View all clubs",
+    "announcementsHeading": "Latest announcements",
+    "viewDetails": "Read more",
+    "viewAllAnnouncements": "View all announcements",
+    "scheduleHeading": "Upcoming schedule",
+    "place": "Location:",
+    "viewAllSchedules": "View full schedule"
+  },
+  "Clubs": {
+    "title": "Clubs",
+    "lead": "Meet the pickleball clubs in Sakura City. Each club page has details about activities and how to get in touch.",
+    "members": "Members: {count}",
+    "viewDetails": "View details"
+  },
+  "ClubDetail": {
+    "back": "Back to clubs",
+    "members": "Members: {count}",
+    "contact": "Contact",
+    "contactPerson": "Contact person:",
+    "website": "Website",
+    "about": "About the club",
+    "activity": "Activities",
+    "days": "Days",
+    "hours": "Hours",
+    "place": "Location",
+    "fee": "Fees",
+    "upcoming": "Upcoming schedule",
+    "noSchedule": "There are no upcoming sessions scheduled.",
+    "gallery": "Photo gallery",
+    "galleryAlt": "{name} activity photo {index}"
+  },
+  "Schedule": {
+    "title": "Schedule",
+    "calendarView": "Monthly calendar",
+    "lead": "Practice schedules for pickleball clubs in Sakura City. To join a session, please contact the club directly."
+  },
+  "Calendar": {
+    "back": "Back to schedule list",
+    "title": "Monthly schedule",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "thisMonth": "This month",
+    "today": "Today",
+    "filter": "Filter by club",
+    "selectClubs": "Select clubs",
+    "selectAll": "Select all",
+    "deselectAll": "Clear all",
+    "legend": "Clubs",
+    "loading": "Loading...",
+    "unknownClub": "Unknown club"
+  },
+  "Announcements": {
+    "title": "Announcements",
+    "lead": "News and tournament information from pickleball in Sakura City.",
+    "viewDetails": "Read more",
+    "back": "Back to announcements"
+  },
+  "Admin": {
+    "readOnly": "This is a read-only demo. Creating, editing, deleting, and uploading images are disabled."
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "back": "Back to home"
+  }
+}

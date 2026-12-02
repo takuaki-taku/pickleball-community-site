@@ -28,6 +28,15 @@ model Club {
   website         String?
   imageUrl        String?
   galleryImages   Json?     // ギャラリー画像をJSONとして保存
+  nameEn String?
+  locationEn String?
+  shortDescriptionEn String?
+  descriptionEn String?
+  activityDaysEn String?
+  activityHoursEn String?
+  activityLocationEn String?
+  feeEn String?
+  contactPersonEn String?
   createdAt       DateTime  @default(now())
   updatedAt       DateTime  @updatedAt
   schedules       Schedule[]
@@ -40,6 +49,8 @@ model Schedule {
   location  String
   details   String?
   isPublic  Boolean  @default(true)
+  locationEn String?
+  detailsEn String?
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
   club      Club     @relation(fields: [clubId], references: [id], onDelete: Cascade)
@@ -53,6 +64,9 @@ model Announcement {
   summary     String
   content     String
   isPublished Boolean  @default(true)
+  titleEn String?
+  summaryEn String?
+  contentEn String?
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
 }

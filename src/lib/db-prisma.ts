@@ -1,5 +1,6 @@
 import prisma from "./prisma"
 import { teams, schedules, announcements } from "./data"
+import { clubsEn, schedulesEn, announcementsEn } from "./data.en"
 
 // 初期データの投入
 export async function seedDatabase() {
@@ -31,6 +32,7 @@ export async function seedDatabase() {
             phone: team.phone,
             website: team.website || null,
             imageUrl: team.imageUrl,
+            ...clubsEn[team.id],
           },
         })
       }
@@ -46,6 +48,7 @@ export async function seedDatabase() {
             details: schedule.details,
             isPublic: schedule.isPublic,
             clubId: schedule.teamId,
+            ...schedulesEn[schedule.id],
           },
         })
       }
@@ -60,6 +63,7 @@ export async function seedDatabase() {
             summary: announcement.summary,
             content: announcement.content,
             isPublished: announcement.isPublished,
+            ...announcementsEn[announcement.id],
           },
         })
       }
@@ -110,6 +114,7 @@ export async function getSchedules() {
       club: {
         select: {
           name: true,
+          nameEn: true,
           color: true,
         },
       },
@@ -125,6 +130,7 @@ export async function getScheduleById(id: string) {
       club: {
         select: {
           name: true,
+          nameEn: true,
           color: true,
         },
       },
@@ -139,6 +145,7 @@ export async function getSchedulesByClubId(clubId: string) {
       club: {
         select: {
           name: true,
+          nameEn: true,
           color: true,
         },
       },
@@ -154,6 +161,7 @@ export async function createSchedule(data: any) {
       club: {
         select: {
           name: true,
+          nameEn: true,
           color: true,
         },
       },
@@ -169,6 +177,7 @@ export async function updateSchedule(id: string, data: any) {
       club: {
         select: {
           name: true,
+          nameEn: true,
           color: true,
         },
       },

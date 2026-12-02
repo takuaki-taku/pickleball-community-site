@@ -1,0 +1,107 @@
+{
+  "Meta": {
+    "siteName": "桜市ピックルボール協会",
+    "description": "架空の団体を題材にしたポートフォリオ用のデモサイトです",
+    "clubsTitle": "クラブ一覧",
+    "scheduleTitle": "スケジュール",
+    "calendarTitle": "月間スケジュール",
+    "announcementsTitle": "お知らせ"
+  },
+  "Nav": {
+    "home": "ホーム",
+    "clubs": "クラブ一覧",
+    "schedule": "スケジュール",
+    "announcements": "お知らせ",
+    "admin": "管理",
+    "openMenu": "メニューを開く",
+    "closeMenu": "メニューを閉じる",
+    "language": "言語を切り替える",
+    "switchTo": "English"
+  },
+  "Footer": {
+    "description": "架空の団体を題材にしたポートフォリオ用のデモサイトです。市内チームの活動スケジュールと大会・イベント情報をまとめて確認できます。",
+    "links": "リンク",
+    "contact": "お問い合わせ",
+    "contactBody": "お問い合わせは以下のメールアドレスまでお願いします。",
+    "copyright": "桜市ピックルボール協会（架空の団体）"
+  },
+  "Home": {
+    "heroTitle": "桜市ピックルボール協会へようこそ",
+    "heroLead": "桜市内のピックルボール愛好家のための情報サイトです。市内チームの活動スケジュールや大会情報をご確認いただけます。",
+    "viewSchedule": "スケジュールを見る",
+    "findClubs": "クラブを探す",
+    "heroAlt": "ピックルボールプレイ風景",
+    "aboutTitle": "ピックルボールとは？",
+    "aboutText": "ピックルボールは、テニス、バドミントン、卓球の要素を組み合わせたスポーツです。老若男女問わず楽しめる、アメリカ発祥の人気スポーツで、日本でも急速に普及しています。",
+    "featureBeginnerTitle": "初心者に優しい",
+    "featureBeginnerBody": "ルールがシンプルで、短時間で基本的なプレイが可能です。",
+    "featureSocialTitle": "社交的",
+    "featureSocialBody": "ダブルスが基本で、交流を深めながら楽しめます。",
+    "featureActiveTitle": "適度な運動量",
+    "featureActiveBody": "激しすぎず、適度な運動量で健康維持に最適です。",
+    "clubsHeading": "市内のクラブ",
+    "viewAllClubs": "すべてのクラブを見る",
+    "announcementsHeading": "最新のお知らせ",
+    "viewDetails": "詳細を見る",
+    "viewAllAnnouncements": "すべてのお知らせを見る",
+    "scheduleHeading": "直近のスケジュール",
+    "place": "場所:",
+    "viewAllSchedules": "すべてのスケジュールを見る"
+  },
+  "Clubs": {
+    "title": "クラブ一覧",
+    "lead": "桜市内のピックルボールクラブをご紹介します。各クラブの詳細ページでは、活動内容や連絡先などの情報をご確認いただけます。",
+    "members": "会員数: {count}名",
+    "viewDetails": "詳細を見る"
+  },
+  "ClubDetail": {
+    "back": "クラブ一覧に戻る",
+    "members": "会員数: {count}名",
+    "contact": "連絡先",
+    "contactPerson": "担当者:",
+    "website": "公式ウェブサイト",
+    "about": "クラブ紹介",
+    "activity": "活動情報",
+    "days": "活動日",
+    "hours": "活動時間",
+    "place": "活動場所",
+    "fee": "会費",
+    "upcoming": "直近のスケジュール",
+    "noSchedule": "現在予定されているスケジュールはありません。",
+    "gallery": "写真ギャラリー",
+    "galleryAlt": "{name}の活動写真 {index}"
+  },
+  "Schedule": {
+    "title": "スケジュール",
+    "calendarView": "月間カレンダー表示",
+    "lead": "桜市内のピックルボールチームの練習スケジュールです。参加を希望される場合は、各チームの連絡先にお問い合わせください。"
+  },
+  "Calendar": {
+    "back": "スケジュール一覧に戻る",
+    "title": "月間スケジュール",
+    "previousMonth": "前月",
+    "nextMonth": "翌月",
+    "thisMonth": "今月",
+    "today": "今日",
+    "filter": "クラブでフィルター",
+    "selectClubs": "クラブを選択",
+    "selectAll": "すべて選択",
+    "deselectAll": "すべて解除",
+    "legend": "チーム凡例",
+    "loading": "読み込み中...",
+    "unknownClub": "不明なチーム"
+  },
+  "Announcements": {
+    "title": "お知らせ",
+    "lead": "桜市内のピックルボール関連のお知らせや大会情報を掲載しています。",
+    "viewDetails": "詳細を見る",
+    "back": "お知らせ一覧に戻る"
+  },
+  "Admin": {
+    "readOnly": "閲覧専用のデモのため、データは変更できません（追加・編集・削除・画像アップロードは無効です）"
+  },
+  "NotFound": {
+    "title": "ページが見つかりません",
+    "back": "ホームに戻る"
+  }
+}
